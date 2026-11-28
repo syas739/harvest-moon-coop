@@ -1,0 +1,26 @@
+# arquivos do jogo e gerados a partir dele: nunca no repositorio
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.mcd
+*.mcr
+*.state
+SCPH*
+engine/generated/
+engine/extract*/
+engine/build/
+launcher/assets/
+launcher/vendor/
+launcher/node_modules/
+launcher/dist*/
+# binarios e registros
+*.exe
+*.dll
+*.asar
+*.zip
+*.log
+__pycache__/
+devolver-itens.txt
+devolver-itens.feito.txt

@@ -1,0 +1,61 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'"><title>Harvest Moon</title><link rel="stylesheet" href="style.css"></head><body>
+<main>
+<header><span class="brand">☾ &nbsp; MINERAL TOWN</span><span class="badge">● &nbsp; OFFLINE · WINDOWS</span></header>
+<section class="graphics"><label for="quality">Qualidade da imagem</label><select id="quality" disabled><option value="original">Original — 1×</option><option value="leve">Leve — 2×</option><option value="hd" selected>HD — 4×</option></select><small>Melhora a renderização 3D. Textos e sprites mantêm os detalhes originais.</small><p id="graphics-status" role="status"></p></section><div class="hero"><section><p class="eyebrow">DE VOLTA À SUA FAZENDA</p><h1>Harvest Moon<span>Back to Nature</span></h1><p class="intro">Uma nova manhã em Mineral Town.<br>Abra sua fazenda direto no computador.</p><div class="actions"><button id="play" disabled>Preparando…</button><button id="settings" class="secondary" disabled>Configurar controles</button></div><p id="status" role="status" aria-live="polite">Verificando os arquivos locais…</p><p id="error" role="alert"></p></section>
+<div class="art" aria-hidden="true"><div class="moon"></div><div class="hill back"></div><div class="hill front"></div><div class="barn"><div class="roof"></div><div class="window"></div><div class="door"></div></div><div class="fence">┼ ┼ ┼ ┼ ┼ ┼</div><div class="field"></div><p>UM DIA DE CADA VEZ.</p></div></div>
+<section class="bottom"><div><h2>Seu teclado, sua fazenda</h2><div class="controls"><span><kbd>↑ ↓ ← →</kbd> Andar</span><span><kbd>Enter</kbd> Start</span><span><kbd>X</kbd> Cruz</span><span><kbd>D</kbd> Círculo</span><span><kbd>A</kbd> Quadrado</span><span><kbd>W</kbd> Triângulo</span><span><kbd>Q / E</kbd> L1 / R1</span><span><kbd>F11</kbd> Tela cheia</span></div></div><div class="save"><h2>Cuide do seu progresso</h2><p>Salve pelo diário do jogo. Faça uma cópia dos memory cards para guardar sua fazenda.</p><button id="saves" class="text" disabled>Abrir pasta de saves ↗</button></div></section>
+<section class="online vgui" aria-labelledby="online-title">
+<div class="win">
+<div class="wtitle"><h2 id="online-title">☾ Harvest Moon — Servidores</h2><span class="engine" id="engine">verificando versão…</span></div>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" id="t-list" aria-selected="true">Internet (Radmin VPN)</button>
+<button class="tab" role="tab" id="t-fav" aria-selected="false">Favoritos</button>
+<button class="tab" role="tab" id="t-create" aria-selected="false">Criar servidor</button>
+<button class="tab" role="tab" id="t-help" aria-selected="false">Ajuda</button>
+</div>
+<div class="wbody">
+<section id="p-list">
+<div class="inset list"><table><thead><tr><th>Servidor</th><th>Jogadores</th><th>Ping</th><th>Versão</th><th>Aberto há</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="info">
+<div class="inset box"><h3>Informações do servidor</h3><div class="kv" id="det"><span>Nenhum selecionado</span><span></span></div></div>
+<div class="inset box"><h3>Jogadores</h3><div class="players" id="ply"></div></div>
+</div>
+<div class="bar">
+<button class="btn main" id="join" disabled>Entrar</button>
+<button class="btn" id="refresh">Atualizar</button>
+<button class="btn" id="fav" disabled>Adicionar aos favoritos</button>
+<button class="btn" id="by-ip">Entrar por IP…</button>
+<span class="wstatus" id="st">Procurando servidores na rede da VPN…</span>
+</div>
+<div class="byip hide" id="ip-row">
+<label>IP do servidor<input id="host-address" placeholder="ex.: 26.0.0.10" maxlength="200" autocomplete="off" spellcheck="false"></label>
+<label>Porta<input id="host-port" type="number" min="1024" max="65535" value="7845"></label>
+<button class="btn main" id="join-ip">Conectar</button><button class="btn" id="ping">Testar conexão</button><button class="btn" id="fav-ip">Salvar nos favoritos</button>
+<p id="ping-result" role="status"></p>
+</div>
+</section>
+<section id="p-create" class="hide">
+<div class="form">
+<span>Nome do servidor</span><input id="c-name" maxlength="32" placeholder="Fazenda">
+<span>Porta</span><input id="c-port" type="number" value="7845" min="1024" max="65535">
+<span>Seu IP na VPN</span><span><span id="addresses">procurando…</span> <button id="copy-ip" class="btn small" hidden>Copiar</button></span>
+<span>Save</span><span class="dim">o seu jogo salvo (memory card do anfitrião)</span>
+</div>
+<div class="bar"><button class="btn main" id="host" disabled>Criar servidor</button><button class="btn" id="stop" disabled>Fechar servidor</button><span class="wstatus" id="cst">Servidor fechado.</span></div>
+<div class="inset log" id="log" aria-live="polite"></div>
+</section>
+<section id="p-help" class="hide"><div class="help">
+<p>Os dois precisam do <b>Radmin VPN ligado</b> na mesma rede e da <b>mesma versão</b> (código no canto da janela).</p>
+<ul>
+<li>Quem hospeda: aba <b>Criar servidor</b>. Na primeira vez o Windows pergunta sobre o firewall: marque <b>redes privadas e públicas</b> e clique em Permitir.</li>
+<li>Quem entra: o servidor aparece na aba Internet. Selecione e clique em <b>Entrar</b> (ou dois cliques). Se não aparecer, use <b>Entrar por IP…</b> com o IP da VPN do anfitrião.</li>
+<li>Cada um vai aonde quiser: cidade, lojas, montanha. No mesmo lugar, um volta a ver o outro.</li>
+<li>Ficou preso? Quem entrou segura <kbd>F8</kbd> (ou os dois analógicos apertados) por 2 segundos e volta para perto do anfitrião.</li>
+<li>O progresso fica no save do anfitrião: <b>durmam escrevendo no diário</b> para salvar.</li>
+</ul>
+<button id="online-saves" class="btn">Abrir saves e registros</button></div></section>
+<p id="online-status" class="hide" role="status"></p><p id="network-error" role="alert"></p>
+</div></div>
+</section>
+<footer><span>Offline por PS1 nativo · cooperativo pelo porte ReFarmed adaptado à sua tradução</span><button id="licenses" class="text">Créditos e licenças</button></footer>
+</main><script src="renderer.js"></script></body></html>

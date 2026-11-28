@@ -1,0 +1,7 @@
+# Itens dados UMA vez ao anfitriao, no primeiro tique na fazenda (id em hex, quantidade).
+# Coloque como devolver-itens.txt na pasta de saves do anfitriao (online\anfitriao).
+# Depois de usado vira devolver-itens.feito.txt. Salvem dormindo nesse dia.
+0064 1    cesta
+0029 32   sementes de cebola
+0028 12   sementes de milho
+0006 1    enxada

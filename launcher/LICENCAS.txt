@@ -1,0 +1,36 @@
+HARVEST MOON OFFLINE — PACOTE PESSOAL
+
+Este pacote reúne um inicializador local e um motor nativo de PlayStation.
+Não é um porte do código original do jogo para PC. Não implementa multiplayer.
+O jogo e a BIOS foram fornecidos pelo usuário e permanecem arquivos separados.
+O pacote foi preparado para uso pessoal neste computador; não é uma autorização
+para publicar ou redistribuir o jogo, a tradução ou a BIOS.
+
+DuckStation: autoria de Connor McLaughlin e colaboradores.
+https://github.com/stenzek/duckstation
+Pacote oficial Windows x64, obtido em 15/11/2026, sem alteração dos binários.
+Arquivo original SHA-256:
+ca02e8eac40c0c6de801638f6b16bec80b605b5df32e406fe2fba7f21016b14b
+Licença: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0.
+A licença integral e avisos acompanham o motor em engine/LICENSE.txt.
+Configurações pessoais e o inicializador são arquivos separados do motor.
+
+Electron 33.4.11: Electron contributors, licença MIT.
+Licença e avisos Chromium acompanham o aplicativo em LICENSE.electron.txt
+e LICENSES.chromium.html.
+
+electron-builder / NSIS: ferramentas de empacotamento. Electron-builder, MIT;
+NSIS, licença zlib/libpng para o código principal e licenças de seus componentes.
+
+O projeto Concord-App do usuário foi consultado como referência da organização
+Electron + NSIS. Código de chat, voz, captura de tela e dados do Concord não
+foram incorporados. Nenhum arquivo do Concord original foi modificado.
+
+MODO COOPERATIVO EXPERIMENTAL
+Base: HMBTN ReFarmed, de DarkSpartan e colaboradores, derivado de GabrielBigardi/HarvestMoonBTN-Recomp.
+https://github.com/d4rksp4rt4n/HMBTN-ReFarmed
+Commit: d5dbc90d1134270439c4aa1d9924f0f71d17de76. Código próprio sob MIT; licença integral em coop/LICENSE-ReFarmed.txt.
+Compilação local adaptada especificamente aos arquivos PT-BR fornecidos pelo usuário. Não é uma imagem oficialmente suportada pelo projeto base.
+O executável recompilado contém código derivado desse jogo; a licença MIT do porte não concede direitos sobre jogo ou tradução.
+SDL2: licença zlib. Renderer Vulkan incorporado: parallel-psx (ISC/MIT), volk (MIT), SPIRV-Cross e headers Vulkan (Apache-2.0). Avisos e licenças acompanham coop/.
+
